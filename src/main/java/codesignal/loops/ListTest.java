@@ -1,3 +1,5 @@
+package codesignal.loops;
+
 import java.util.ArrayList;
 
 class ListTest {

@@ -1,4 +1,4 @@
-package codesignal;
+package codesignal.loops;
 
 import java.util.ArrayList;
 
