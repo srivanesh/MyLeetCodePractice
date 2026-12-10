@@ -1,4 +1,4 @@
-package Medium;
+package com.code.medium;
 
 public class GasStation {
     public static void main(String[] args) {

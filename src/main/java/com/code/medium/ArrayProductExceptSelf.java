@@ -1,4 +1,4 @@
-package Medium;
+package com.code.medium;
 
 import java.util.Arrays;
 
